@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oscar Julio - Desarrollador Backend & Seguridad Digital</title>
+    <meta name="description" content="Portafolio profesional de Oscar Julio, experto en Python, PostgreSQL y Ciberseguridad.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <div class="bg-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <nav class="container" style="padding-top: 2rem; display: flex; justify-content: space-between; align-items: center; position: fixed; width: 100%; top: 0; left: 50%; transform: translateX(-50%); z-index: 100;">
+        <div class="logo gradient-text" style="font-weight: 800; font-size: 1.5rem;">OJ.</div>
+        <div class="links" style="display: flex; gap: 2rem; align-items: center;">
+            <a href="#about" style="color: var(--text-muted); text-decoration: none;">Sobre Mí</a>
+            <a href="#services" style="color: var(--text-muted); text-decoration: none;">Servicios</a>
+            <a href="https://github.com/Oscarhp3d" target="_blank" style="color: var(--text-muted); text-decoration: none; display: flex; align-items: center; gap: 0.5rem;"><i data-lucide="github" style="width: 18px;"></i> GitHub</a>
+            <a href="#contact" class="btn" style="padding: 0.5rem 1.5rem;">Contáctame</a>
+        </div>
+    </nav>
+
+    <header class="hero container">
+        <div class="profile-container">
+            <div class="profile-glow"></div>
+            <img src="foto.jpeg" alt="Oscar Julio" class="profile-img">
+        </div>
+        <div class="status-badge">
+            <div class="pulse-dot"></div>
+            DISPONIBLE PARA PROYECTOS
+        </div>
+        <h1 class="gradient-text">Oscar Julio</h1>
+        
+        <div class="terminal-window">
+            <div class="terminal-header">
+                <div class="dot dot-red"></div>
+                <div class="dot dot-yellow"></div>
+                <div class="dot dot-green"></div>
+            </div>
+            <div style="color: #bbb;">$ system.info()</div>
+            <div class="typewriter" style="color: #4facfe;">> Desarrollador Backend Python</div>
+            <div style="color: #bbb;">$ security.status()</div>
+            <div style="color: #00f2fe;">> Ciberseguridad: Activa (Ley 1581, MSPI)</div>
+        </div>
+
+        <div style="margin-top: 2rem; display: flex; gap: 1rem; justify-content: center;">
+            <a href="#projects" class="btn btn-glow">Ver Proyectos</a>
+            <a href="https://github.com/Oscarhp3d" target="_blank" class="btn" style="background: rgba(255,255,255,0.1); border: 1px solid var(--glass-border); display: flex; align-items: center; gap: 0.5rem;">
+                <i data-lucide="github"></i> Mi Código
+            </a>
+        </div>
+    </header>
+
+    <section id="about" class="container">
+        <div class="glass-card">
+            <h2 class="gradient-text" style="margin-bottom: 1.5rem; font-size: 2.5rem;">¿Por qué contratarme?</h2>
+            <div class="grid" style="margin-bottom: 3rem;">
+                <div class="counter-box">
+                    <span class="counter-num gradient-text" data-target="2026">0</span>
+                    <span style="color: var(--text-muted);">Certificaciones 2026</span>
+                </div>
+                <div class="counter-box">
+                    <span class="counter-num gradient-text" data-target="100">0</span>
+                    <span style="color: var(--text-muted);">% Pasión por el Backend</span>
+                </div>
+                <div class="counter-box">
+                    <span class="counter-num gradient-text" data-target="1581">0</span>
+                    <span style="color: var(--text-muted);">Ley 1581 Expert</span>
+                </div>
+            </div>
+            
+            <div class="grid">
+                <div>
+                    <h3 style="margin-bottom: 1rem;">Stack Técnico</h3>
+                    <div class="skills-container">
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">PostgreSQL</span>
+                        <span class="skill-tag">SQL Avanzado</span>
+                        <span class="skill-tag">MSPI</span>
+                        <span class="skill-tag">Auditoría TI</span>
+                        <span class="skill-tag">Ley 1581</span>
+                        <span class="skill-tag">GitHub Pages</span>
+                    </div>
+                </div>
+                <div>
+                    <h3 style="margin-bottom: 1rem;">Habilidades Blandas</h3>
+                    <ul style="list-style: none; color: var(--text-muted); margin-bottom: 1.5rem;">
+                        <li><i data-lucide="check" style="width: 16px; margin-right: 8px;"></i>Responsabilidad y compromiso</li>
+                        <li><i data-lucide="check" style="width: 16px; margin-right: 8px;"></i>Comunicación clara</li>
+                        <li><i data-lucide="check" style="width: 16px; margin-right: 8px;"></i>Aprendizaje continuo</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="container">
+        <h2 class="gradient-text" style="text-align: center; margin-bottom: 3rem; font-size: 3rem;">Servicios</h2>
+        <div class="grid">
+            <div class="glass-card">
+                <i data-lucide="shield" style="width: 48px; height: 48px; color: var(--primary); margin-bottom: 1rem;"></i>
+                <h3>Auditoría de Seguridad</h3>
+                <p style="color: var(--text-muted);">Revisión de controles bajo el modelo MSPI y diagnóstico de vulnerabilidades.</p>
+            </div>
+            <div class="glass-card">
+                <i data-lucide="code" style="width: 48px; height: 48px; color: var(--secondary); margin-bottom: 1rem;"></i>
+                <h3>Backend Python</h3>
+                <p style="color: var(--text-muted);">Desarrollo de scripts, automatizaciones y APIs robustas.</p>
+            </div>
+            <div class="glass-card">
+                <i data-lucide="database" style="width: 48px; height: 48px; color: var(--accent); margin-bottom: 1rem;"></i>
+                <h3>PostgreSQL</h3>
+                <p style="color: var(--text-muted);">Diseño de esquemas, consultas complejas y optimización de rendimiento.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="container">
+        <h2 class="gradient-text" style="text-align: center; margin-bottom: 3rem; font-size: 3rem;">Proyectos en GitHub</h2>
+        <div class="grid">
+            <div class="glass-card" style="padding: 0; overflow: hidden;">
+                <div style="height: 180px; background: linear-gradient(45deg, #4facfe, #00f2fe); display: flex; align-items: center; justify-content: center;">
+                    <i data-lucide="shopping-cart" style="width: 64px; height: 64px; color: white;"></i>
+                </div>
+                <div style="padding: 2rem;">
+                    <h3>MarketVape</h3>
+                    <p style="color: var(--text-muted); margin-top: 0.5rem; font-size: 0.9rem;">E-commerce completo desarrollado con Django. Incluye gestión de usuarios, catálogo y sistema de pagos.</p>
+                    <div style="margin-top: 1rem; display: flex; gap: 0.5rem; flex-wrap: wrap;">
+                        <span class="skill-tag" style="font-size: 0.7rem;">Django</span>
+                        <span class="skill-tag" style="font-size: 0.7rem;">Python</span>
+                        <span class="skill-tag" style="font-size: 0.7rem;">SQLite</span>
+                    </div>
+                    <a href="https://github.com/Oscarhp3d/marketvape" target="_blank" class="gradient-text" style="display: inline-block; margin-top: 1.5rem; text-decoration: none; font-weight: 600;">Ver Repositorio <i data-lucide="external-link" style="width: 14px; vertical-align: middle;"></i></a>
+                </div>
+            </div>
+            <div class="glass-card" style="padding: 0; overflow: hidden;">
+                <div style="height: 180px; background: linear-gradient(45deg, #00f2fe, #ff0080); display: flex; align-items: center; justify-content: center;">
+                    <i data-lucide="layers" style="width: 64px; height: 64px; color: white;"></i>
+                </div>
+                <div style="padding: 2rem;">
+                    <h3>Mi Proyecto Flask</h3>
+                    <p style="color: var(--text-muted); margin-top: 0.5rem; font-size: 0.9rem;">Aplicación web ágil utilizando el micro-framework Flask. Implementa lógica modular y plantillas Jinja2.</p>
+                    <div style="margin-top: 1rem; display: flex; gap: 0.5rem; flex-wrap: wrap;">
+                        <span class="skill-tag" style="font-size: 0.7rem;">Flask</span>
+                        <span class="skill-tag" style="font-size: 0.7rem;">Python</span>
+                        <span class="skill-tag" style="font-size: 0.7rem;">Jinja2</span>
+                    </div>
+                    <a href="https://github.com/Oscarhp3d/mi-proyecto-flask" target="_blank" class="gradient-text" style="display: inline-block; margin-top: 1.5rem; text-decoration: none; font-weight: 600;">Ver Repositorio <i data-lucide="external-link" style="width: 14px; vertical-align: middle;"></i></a>
+                </div>
+            </div>
+            <div class="glass-card" style="padding: 0; overflow: hidden;">
+                <div style="height: 180px; background: linear-gradient(45deg, #ff0080, #4facfe); display: flex; align-items: center; justify-content: center;">
+                    <i data-lucide="layout" style="width: 64px; height: 64px; color: white;"></i>
+                </div>
+                <div style="padding: 2rem;">
+                    <h3>Para-Mi</h3>
+                    <p style="color: var(--text-muted); margin-top: 0.5rem; font-size: 0.9rem;">Landing page responsiva con enfoque en diseño limpio y experiencia de usuario optimizada.</p>
+                    <div style="margin-top: 1rem; display: flex; gap: 0.5rem; flex-wrap: wrap;">
+                        <span class="skill-tag" style="font-size: 0.7rem;">HTML5</span>
+                        <span class="skill-tag" style="font-size: 0.7rem;">CSS3</span>
+                        <span class="skill-tag" style="font-size: 0.7rem;">JavaScript</span>
+                    </div>
+                    <a href="https://github.com/Oscarhp3d/para-mi" target="_blank" class="gradient-text" style="display: inline-block; margin-top: 1.5rem; text-decoration: none; font-weight: 600;">Ver Repositorio <i data-lucide="external-link" style="width: 14px; vertical-align: middle;"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="certifications" class="container">
+        <h2 class="gradient-text" style="text-align: center; margin-bottom: 3rem; font-size: 3rem;">Insignias & Certificados</h2>
+        <div class="grid">
+            <div class="glass-card" style="text-align: center;">
+                <div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="0b5e9e9e-95e8-484c-b2d2-85c506b94f21" data-share-badge-host="https://www.credly.com"></div>
+                <script type="text/javascript" async src="//cdn.credly.com/assets/utilities/embed.js"></script>
+                <p style="margin-top: 1rem;"><a href="https://www.credly.com/badges/0b5e9e9e-95e8-484c-b2d2-85c506b94f21/public_url" target="_blank" class="gradient-text" style="text-decoration: none; font-weight: 600;">Ver en Credly</a></p>
+            </div>
+            <div class="glass-card">
+                <h3>Certificados PDF</h3>
+                <ul style="list-style: none; margin-top: 1rem;">
+                    <li style="margin-bottom: 0.8rem;"><a href="Certificado IBM.pdf" target="_blank" style="color: var(--text-muted); text-decoration: none;"><i data-lucide="award" style="width: 16px; vertical-align: middle; margin-right: 8px;"></i> IBM Professional Certificate</a></li>
+                    <li style="margin-bottom: 0.8rem;"><a href="Certificado_Modelo_de_Seguridad_y_Privacidad_de_la_Informacin_-_MSPI.pdf" target="_blank" style="color: var(--text-muted); text-decoration: none;"><i data-lucide="shield" style="width: 16px; vertical-align: middle; margin-right: 8px;"></i> Modelo MSPI (MinTIC)</a></li>
+                    <li style="margin-bottom: 0.8rem;"><a href="Certificado_curso_Seguridad_Digital.pdf" target="_blank" style="color: var(--text-muted); text-decoration: none;"><i data-lucide="lock" style="width: 16px; vertical-align: middle; margin-right: 8px;"></i> Seguridad Digital (Talento GovTech)</a></li>
+                    <li style="margin-bottom: 0.8rem;"><a href="Certificado_de_Seguridad_y_Privacidad_Digital_de_la_Informacin_Actualizada.pdf" target="_blank" style="color: var(--text-muted); text-decoration: none;"><i data-lucide="check-circle" style="width: 16px; vertical-align: middle; margin-right: 8px;"></i> Seguridad y Privacidad Actualizada</a></li>
+                    <li style="margin-bottom: 0.8rem;"><a href="EL  PODER DE LA ANALITICA DE DATOS CON POWER BI.pdf" target="_blank" style="color: var(--text-muted); text-decoration: none;"><i data-lucide="bar-chart-2" style="width: 16px; vertical-align: middle; margin-right: 8px;"></i> Analítica Power BI</a></li>
+                    <li style="margin-bottom: 0.8rem;"><a href="certificadoAPI_LKTRUWFN.pdf" target="_blank" style="color: var(--text-muted); text-decoration: none;"><i data-lucide="api" style="width: 16px; vertical-align: middle; margin-right: 8px;"></i> Certificado API Development</a></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="container">
+        <h2 class="gradient-text" style="margin-bottom: 3rem; font-size: 3rem;">Formación & Trayectoria</h2>
+        <div class="timeline">
+            <div class="timeline-item">
+                <h3 class="gradient-text">2023 - Presente</h3>
+                <p>Tecnología en Desarrollo de Sistemas de Información</p>
+                <small style="color: var(--text-muted);">Corporación Universitaria Rafael Núñez</small>
+            </div>
+            <div class="timeline-item">
+                <h3 class="gradient-text">2026</h3>
+                <p>Certificaciones en Ciberseguridad y MSPI</p>
+                <small style="color: var(--text-muted);">MinTIC / SIC Colombia</small>
+            </div>
+            <div class="timeline-item">
+                <h3 class="gradient-text">2022</h3>
+                <p>Bachiller Académico</p>
+                <small style="color: var(--text-muted);">Colegio Militar Almirante Colón</small>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="container" style="text-align: center;">
+        <div class="glass-card">
+            <h2 class="gradient-text" style="font-size: 3rem; margin-bottom: 1rem;">¿Listo para trabajar juntos?</h2>
+            <p style="font-size: 1.2rem; color: var(--text-muted); margin-bottom: 2rem;">Escríbeme y respondere en menos de 24 horas.</p>
+            <div style="display: flex; justify-content: center; gap: 2rem; flex-wrap: wrap;">
+                <a href="mailto:ojulioguerrero@gmail.com" style="color: white; text-decoration: none; display: flex; align-items: center; gap: 0.5rem;">
+                    <i data-lucide="mail"></i> ojulioguerrero@gmail.com
+                </a>
+                <a href="https://github.com/Oscarhp3d" target="_blank" style="color: white; text-decoration: none; display: flex; align-items: center; gap: 0.5rem;">
+                    <i data-lucide="github"></i> GitHub: Oscarhp3d
+                </a>
+                <a href="tel:+573045729230" style="color: white; text-decoration: none; display: flex; align-items: center; gap: 0.5rem;">
+                    <i data-lucide="phone"></i> +57 304 572 9230
+                </a>
+            </div>
+            <div style="margin-top: 3rem;">
+                <a href="HV_OscarJulio.pdf" target="_blank" class="btn btn-glow" style="font-size: 1.2rem; padding: 1.2rem 3rem;">Descargar CV (PDF)</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="container" style="padding: 4rem 0; text-align: center; color: var(--text-muted);">
+        <p>&copy; 2026 Oscar Julio. Pasacaballos, Bolívar, Colombia.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
